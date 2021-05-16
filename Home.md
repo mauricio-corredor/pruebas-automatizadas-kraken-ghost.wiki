@@ -1,4 +1,4 @@
-Welcome to the pruebas-automatizadas-kraken-ghost wiki!
+Listado de diferencias encontradas de la version Ghost 3.3.0 a Ghost 3.42.5
 
 |name|about|title|labels|assignees|
 |--|--|--|--|--|
