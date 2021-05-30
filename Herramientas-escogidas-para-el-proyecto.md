@@ -1,0 +1,7 @@
+|Herramienta|Tipo|Pro|Contra|
+|--|--|--|--|
+|Pruebas manuales| Exploratorias |  <ul><li>Permiten realizar un análisis y sugerencias en base a la experiencia del ingeniero que prueba</li><li>Permiten realizar pruebas que no se pueden automatizar o son muy difíciles de automatizar, eg captcha</li><li>Permiten conocer la aplicación y generar escenarios de una aplicación con la cual no se ha trabajado</li><li>Apoya la creación de diagramas y documentación (diagrama GUI)</li><li>Criterio humano para cobertura de escenarios</li></ul> | <ul><li>No explora escenarios no contemplados, a diferencia de rippers o monkeys</li><li>Exploración sesgada</li><li>Puede tener un poco de sesgo a la hora de la ejecución</li><li>Se realiza trabajo repetitivo</li><li>Puede ser difícil repetir la prueba si es muy compleja</li><li>Muy costosas en cuanto al tiempo</li><li>Es muy difícil recopilar los datos obtenidos luego de realizar las pruebas. (videos, reportes, etc)</li></ul> |
+|Listado de posts|Se aumentaron las columnas de los posts (se agrego columna de enviado y abierto|diferencia en columnas post|diferencia|
+|Presentacion general del home|Se muestra un contenido diferente en el home de una version a la otra|diferencia en home|diferencia|
+|Acceso a los posts scheduled|Se presenta en el nuevo menu manera de filtrar rapidamente los posts que estan progrmaados|diferencia visualizacion de posts|diferencia|
+|Acceso a los posts publicados|Se presenta en el nuevo menu manera de filtrar rapidamente los posts que estan publicados|diferencia visualizacion de posts|diferencia|
