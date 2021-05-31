@@ -188,3 +188,29 @@
         </tr>
     </tbody>
 </table>
+
+### Reflexión Ricardo Arango
+
+<table class="tableizer-table">
+<thead><tr class="tableizer-firstrow"><th>¿Qué debo dejar de hacer? (DROP) </th><th>¿Por qué quiero dejar de hacerlo? </th><th>¿Qué acciones o compromisos me ayudarían a dejar de hacerlo? </th></tr></thead><tbody>
+ <tr><td>Omitir las reuniones grupales</td><td>Porque son reuniones que permiten organizar el trabajo del equipo.</td><td>Progrmar un calendario y no hacer caso omision</td></tr>
+ <tr><td>Trabajar en el proyecto a última hora.</td><td>Porque genera estrés y es muy probable que no se cumpla con la entrega.</td><td>Planear mejor los tiempos disponibles y repartirlos en las dos materias.</td></tr>
+</tbody></table>
+
+<table class="tableizer-table">
+<thead><tr class="tableizer-firstrow"><th>¿Qué debo empezar hacer? (ADD) </th><th>¿Por qué debo empezar hacer esto? </th><th>¿Qué acciones o compromisos me ayudarían a empezar a hacer esto? </th></tr></thead><tbody>
+ <tr><td>Revisar a detalle los criterios de evaluación (entregables)</td><td>Muchas veces no logro entender lo que se debe entregar y termino haciendo cosas que no generan tanto valor en las rubricas a evaluar</td><td>El primer dia de la semana de entrega revisar los detalles de la entrega y aprovechar al máximo las reuniones con el PM.</td></tr>
+ <tr><td>Ser extricto con las reuniones y tiempos establecidos por el equipo.</td><td>Sin estas no se alcanza a dimensionar que es lo que falta, sobretodo la parte que no es entregable en codigo, como esta retrospectiva se le pasa a uno por alto</td><td>Planear mejor los tiempos disponibles y repartirlos en las dos materias.</td></tr>
+</tbody></table>
+
+<table class="tableizer-table">
+<thead><tr class="tableizer-firstrow"><th>¿Qué debo seguir haciendo? (KEEP) </th><th>¿Por qué quiero seguir haciéndolo? </th><th>¿Qué acciones o compromisos me ayudarían a seguir haciéndolo? </th></tr></thead><tbody>
+ <tr><td>Contactar equipo para resolver dudas o bloqueos.</td><td>Porque el equipo ha sido un gran apoyo para el cumplimiento de los objetivos.</td><td>Mantener comunicación fluida con el equipo.</td></tr>
+ <tr><td>Consultar recursos adicionales y acudir a los tutores </td><td>Porque con estos he encontrado otras maneras de realizar los problemas planteados</td><td>Planear con tiempo mis horas de trabajo para poder hacer esto tranquilo y que coincidan con las monitorias</td></tr>
+</tbody></table>
+
+<table class="tableizer-table">
+<thead><tr class="tableizer-firstrow"><th>¿Qué debo hacer mejor? (IMPROVE) </th><th>¿Por qué debo hacer más de esto? </th><th>¿Qué acciones o compromisos me ayudarían a hacer más de esto? </th></tr></thead><tbody>
+ <tr><td>Debo mejorar mi compromiso con el equipo.</td><td>Para no perjudicar al equipo.</td><td>Actualizar y dejar listo todo el entorno de desarrollo en el nuevo pc</td></tr>
+ <tr><td>Distribuir el trabajo entre los miembros del equipo.</td><td>Porque se asignan actividades parciales y al final quedan unas sin desarrollar.</td><td>Asignar actividades al inicio de semana contra entregable.</td></tr>
+</tbody></table>
