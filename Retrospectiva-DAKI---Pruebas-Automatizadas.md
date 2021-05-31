@@ -105,4 +105,86 @@
         </tbody>
     </table>
 
----
+
+
+### Reflexión Jimmy Cárdenas
+
+<table>
+    <tbody>
+        <tr>
+            <td><strong>¿Qué debo dejar de hacer? (DROP)</strong>&nbsp;</td>
+            <td><strong>¿Por qué quiero dejar de hacerlo?</strong>&nbsp;</td>
+            <td><strong>¿Qué acciones o compromisos me ayudarían a dejar de hacerlo?</strong>&nbsp;</td>
+        </tr>
+        <tr>
+            <td>Terminar el trabajo antes del fin de semana</td>
+            <td>Porque se acumula mucho trabajo en poco tiempo</td>
+            <td>Poner fechas anticipadas para terminar el trabajo</td>
+        </tr>
+        <tr>
+            <td>No leer las indicaciones de los trabajos antes de la sesión con el PM</td>
+            <td>Porque si las leyera antes tendría más preguntas para el PM</td>
+            <td>Leer los enunciados de las entregas semanales antes de la sesión con el PM</td>
+        </tr>
+    </tbody>
+</table>
+
+<table>
+    <tbody>
+        <tr>
+            <td><strong>¿Qué debo empezar hacer? (ADD)</strong>&nbsp;</td>
+            <td><strong>¿Por qué debo empezar a hacer esto?</strong>&nbsp;</td>
+            <td><strong>¿Qué acciones o compromisos me ayudarían a empezar a hacer esto?</strong>&nbsp;</td>
+        </tr>
+        <tr>
+            <td>Crear sesiones en la semana para planear las actividades grupales</td>
+            <td>Porque podríamos planear de mejor forma las entregas semanales</td>
+            <td>Agendar reuniones semanales</td>
+        </tr>
+        <tr>
+            <td>Estudiar y aumentar mis conocimientos en herramientas de pruebas</td>
+            <td>Porque teniendo los conocimientos podría realizar entregas más rápidamente</td>
+            <td>Crear espacios que permitan estudiar y profundizar los temas vistos</td>
+        </tr>
+    </tbody>
+</table>
+
+<table>
+    <tbody>
+        <tr>
+            <td><strong>¿Qué debo seguir haciendo? (KEEP)</strong>&nbsp;</td>
+            <td><strong>¿Por qué quiero seguir haciéndolo?</strong>&nbsp;</td>
+            <td><strong>¿Qué acciones o compromisos me ayudarían a seguir haciéndolo?</strong>&nbsp;</td>
+        </tr>
+        <tr>
+            <td>Tener reuniones con los compañeros de trabajo</td>
+            <td>Porque nos ayuda a culminar los trabajos exitosamente</td>
+            <td>Seguir agendando la reunión de los fines de semana en equipo</td>
+        </tr>
+        <tr>
+            <td>Estudiar todo el material de la semana previo a la realización de los trabajos</td>
+            <td>Me ayuda a entender de mejor forma los temas y actividades que se deben realizar</td>
+            <td>Tomar notas del material semanal del curso</td>
+        </tr>
+    </tbody>
+</table>
+
+<table>
+    <tbody>
+        <tr>
+            <td><strong>¿Qué debo hacer mejor? (IMPROVE)</strong>&nbsp;</td>
+            <td><strong>¿Por qué debo hacer más de esto?</strong>&nbsp;</td>
+            <td><strong>¿Qué acciones o compromisos me ayudarían a hacer más de esto?</strong>&nbsp;</td>
+        </tr>
+        <tr>
+            <td>Mejorar el código que se entrega en las actividades</td>
+            <td>Porque sería más entendible y organizado para otra persona</td>
+            <td>Guiándome de buenas practicas existentes</td>
+        </tr>
+        <tr>
+            <td>Aumentar la cantidad de escenarios</td>
+            <td>Porque con ésto tendría más practica de los temas y herramientas del curso</td>
+            <td>Creando nuevos escenarios adicionales a los requeridos</td>
+        </tr>
+    </tbody>
+</table>
