@@ -214,3 +214,71 @@
  <tr><td>Debo mejorar mi compromiso con el equipo.</td><td>Para no perjudicar al equipo.</td><td>Actualizar y dejar listo todo el entorno de desarrollo en el nuevo pc</td></tr>
  <tr><td>Distribuir el trabajo entre los miembros del equipo.</td><td>Porque se asignan actividades parciales y al final quedan unas sin desarrollar.</td><td>Asignar actividades al inicio de semana contra entregable.</td></tr>
 </tbody></table>
+
+
+## Reflexión Darwin Moreno
+
+<table>
+    <tbody>
+        <tr>
+            <td><strong>¿Qué debo dejar de hacer? (DROP)</strong>&nbsp;</td>
+            <td><strong>¿Por qué quiero dejar de hacerlo?</strong>&nbsp;</td>
+            <td><strong>¿Qué acciones o compromisos me ayudarían a dejar de hacerlo?</strong>&nbsp;</td>
+        </tr>
+        <tr>
+            <td>Dejar el mayor porcentaje de actividades para el fin de semana</td>
+            <td>Para evitar sobrecarga el fin de semana y dedicar tiempo a ajustes y correcciones</td>
+            <td>Aumentar el numero de horas/trabajo/noche entre semana balanceando el numero entre las diferentes materias del ciclo</td>
+        </tr>
+    </tbody>
+</table>
+
+<table>
+    <tbody>
+        <tr>
+            <td><strong>¿Qué debo empezar hacer? (ADD)</strong>&nbsp;</td>
+            <td><strong>¿Por qué debo empezar a hacer esto?</strong>&nbsp;</td>
+            <td><strong>¿Qué acciones o compromisos me ayudarían a empezar a hacer esto?</strong>&nbsp;</td>
+        </tr>
+        <tr>
+            <td>Mejorar distribución de tiempos/actividad/semana</td>
+            <td>Para ser más consecuente con el tiempo a emplear y la demanda de cada tarea</td>
+            <td>Mediante alguna herramienta pueda describirse la relación planteada y ejecutarla lo mas ceñido posible</td>
+        </tr>
+</table>
+
+<table>
+    <tbody>
+        <tr>
+            <td><strong>¿Qué debo seguir haciendo? (KEEP)</strong>&nbsp;</td>
+            <td><strong>¿Por qué quiero seguir haciéndolo?</strong>&nbsp;</td>
+            <td><strong>¿Qué acciones o compromisos me ayudarían a seguir haciéndolo?</strong>&nbsp;</td>
+        </tr>
+        <tr>
+            <td>Mantener la búsqueda de apoyo externo para recortar la curva de aprendizaje como lo ha sido de la nueva herramienta</td>
+            <td>Para mejorar el conocimiento de la herramienta y poder aplicarlo en esta y seguramente en materias posteriores</td>
+            <td>Seguir aumentando paulatinamente tiempo de entrenamiento
+        <tr>
+    </tbody>
+</table>
+
+<table>
+    <tbody>
+        <tr>
+            <td><strong>¿Qué debo hacer mejor? (IMPROVE)</strong>&nbsp;</td>
+            <td><strong>¿Por qué debo hacer más de esto?</strong>&nbsp;</td>
+            <td><strong>¿Qué acciones o compromisos me ayudarían a hacer más de esto?</strong>&nbsp;</td>
+        </tr>
+        <tr>
+            <td>aumentar los ciclos de retroalimentación</td>
+            <td>para poder mejorar los resultados de las entregas</td>
+            <td>Dedicar mas tiempo a retroalimentar</td>
+        </tr>
+        <tr>
+            <td>Mejorar las habilidades técnicas</td>
+            <td>Aumentar velocidad de ciclos de desarrollo</td>
+            <td>Estudiar con mas esfuerzo</td>
+        </tr>
+    </tbody>
+</table>
+
